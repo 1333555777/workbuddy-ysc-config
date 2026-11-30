@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30 05:37:05",
-  "success": 7,
+  "updated_at": "2026-11-30 19:17:42",
+  "success": 8,
   "total": 10,
   "sources": {
     "feimao": {
       "name": "肥猫",
-      "ok": false,
-      "type": null,
-      "error": "无法解析为 JSON"
+      "ok": true,
+      "type": "single",
+      "error": null
     },
     "wangerxiao": {
       "name": "王二小",
