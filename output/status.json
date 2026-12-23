@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:30:32",
+  "updated_at": "2026-12-24 03:50:16",
   "success": 8,
   "total": 10,
   "sources": {
@@ -55,7 +55,7 @@
       "name": "佳佳在线·小沙",
       "ok": false,
       "type": null,
-      "error": "https://jijietvbox.lol/xiaosha.json: <urlopen error [Errno 104] Connection reset by peer>"
+      "error": "https://jijietvbox.lol/xiaosha.json: HTTP Error 404: Not Found"
     },
     "jiajia_jieluntan": {
       "name": "佳佳在线·论坛",
